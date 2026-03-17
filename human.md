@@ -1,5 +1,3 @@
-# .nomo
-
 ---
 align: top
 theme: system
@@ -7,7 +5,7 @@ font: system
 fontsize: 14.4px
 ---
 
-# Max
+hey, am max
 
 {{I design and build products, tools, and internet things that feel more human.}}
 
@@ -31,7 +29,6 @@ I build:
 - experimental creative software
 - systems that connect design and code
 
-[Projects](/content/projects)
 
 ## Belief
 
